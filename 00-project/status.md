@@ -1,7 +1,4 @@
 # 当前任务与决策
-P0-00 原始成果归档，下一阶段 P0-01 独立审查；尚未定型。
-已核验私有仓库、pull/push 授权、原始 README 与 main b25c0afc6c91d1892280c6852d1a37fdb73b8608；参考项目固定 SHA 的五份文件与 Drive 目录；当前 Drive 目录创建、Gemini 原始报告及3图移动并回读，ChatGPT 5图上传及元数据核验。实际 GitHub 写入及回读以提交和验收记录为准。
-确认：Amazon US 高端厨房审美、功能、竞争、商业/工程可行性；不预设结构；ChatGPT 主责研究总控，Gemini 主责最终图；Drive 交换/GitHub 版本。未确认：盖架构、材料参数、容量、尺寸、售价、成本、重量、温度、颜色、专利及性能。
-原始方案仅作为输入：ChatGPT FORMA 可拆边框/两平台/4容量；Gemini KOVA 双硬度一体包胶/微竖纹/模数组合/绑带。差异只是待审项目，禁止直接合并。
-缺口：历史 ChatGPT 引用 URL 未恢复；Gemini 文本无逐项链接，部分货币格式可能丢失；Amazon VOC、销量、关键词、供应商报价、CAD/样机、专利、合规测试未取得；Gemini 图像视觉待审；ChatGPT 4图不合格；无跨模型自动通信验证。
-下一任务：恢复双方完整原件，逐项核实事实、引用和图文一致性，反证、差异、盲区及证据缺口；制定 P1/P2 采集方案与 Gemini G01 首轮独立交叉评审，验证交换路径。仅 P0-01 开始后执行，不提前定型。
+P0-00已归档（原始基线702ee4126d3529d583732d8c29e9bc70047d0082）；P0-01 独立桌面审查完成，G01待Gemini实际读取及回传、P1业务数据待采、P2待选ASIN。Issue #1保持开放。尚未定型。
+已核对main、原始规范/章程/需求/报告/索引、Gemini Drive与GitHub文本一致、8张原图实际读取且MD5一致；ChatGPT原始全文Drive副本按段落索引核对一致（未返回的全为空白字符）：https://docs.google.com/document/d/16Q8sCViyPND_jhv2oy59qE8Y693c_QkFNc7x9Rk8W1c/edit 。G01任务Drive读回校验通过：https://docs.google.com/document/d/1CPgRWq9Vto8nCTCeGupUrC54ft5rp5-qba3reCw8kzU/edit 。未验证Gemini访问或自动通信，不改权限。
+正式成果：[独立审查](../02-research/p0-01-independent-review.md)、[新增证据](../02-research/p0-01-evidence.md)、[G01](../02-research/gemini-g01.md)、[P1/P2采集](../02-research/p1-p2-data-plan.md)。核心反证：Bentgo直接竞争、无扣运输保持、OXO测试漏、KOVA高价无市场依据、双硬度与微竖纹模数未验证；维持候选而非定型。历史引用无法恢复、业务数据/VOC、报价、具体FBA、样件、FTO及合规未完成。下一步：G01和P1采集并行；P1分析后挑ASIN执行P2。任何新增设计冻结需证据。
